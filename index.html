@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
+    <title>Sumina Gaha — Aspiring Full-Stack Web Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Sumina Gaha, a BSc CSIT student from Nepal learning MERN stack development and seeking internship and entry-level web development opportunities."
+    />
+    <meta
+      name="keywords"
+      content="Sumina Gaha, full-stack developer, MERN stack, React developer, web developer Nepal, BSc CSIT, internship, portfolio"
+    />
+    <meta name="author" content="Sumina Gaha" />
+    <meta name="robots" content="index, follow" />
+    <!-- TODO: after deploying, uncomment and set your real URL -->
+    <!-- <link rel="canonical" href="https://YOUR-DOMAIN.vercel.app/" /> -->
+
+    <!-- Open Graph / social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sumina Gaha — Aspiring Full-Stack Web Developer" />
+    <meta
+      property="og:description"
+      content="BSc CSIT student from Nepal building practical web applications with the MERN stack. Open to internships and entry-level roles."
+    />
+    <meta property="og:image" content="/images/og-image.png" />
+    <!-- TODO: set og:url to your deployed URL -->
+    <!-- <meta property="og:url" content="https://YOUR-DOMAIN.vercel.app/" /> -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sumina Gaha — Aspiring Full-Stack Web Developer" />
+    <meta
+      name="twitter:description"
+      content="BSc CSIT student from Nepal building practical web applications with the MERN stack."
+    />
+    <meta name="twitter:image" content="/images/og-image.png" />
+
+    <!-- Icons & theme -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0c0c10" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fafafb" media="(prefers-color-scheme: light)" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply the saved theme before first paint to avoid a flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sumina Gaha",
+        "jobTitle": "Aspiring Full-Stack Web Developer",
+        "address": { "@type": "PostalAddress", "addressCountry": "NP" },
+        "knowsAbout": ["React", "Node.js", "Express.js", "MongoDB", "PHP", "MySQL", "JavaScript"]
+      }
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p style="padding: 2rem; font-family: sans-serif">
+        This portfolio needs JavaScript to run. Please enable it to view the site.
+      </p>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
